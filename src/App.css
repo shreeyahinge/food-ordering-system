@@ -1,38 +1,96 @@
-.App {
-  text-align: center;
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body{
+  background:#fff4ea;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+header{
+  background:#ff6b35;
+  color:white;
+  text-align:center;
+  padding:20px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.container{
+  display:flex;
+  gap:20px;
+  padding:20px;
 }
 
-.App-link {
-  color: #61dafb;
+.menu{
+  width:70%;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.cart{
+  width:30%;
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 0 10px gray;
+}
+
+.food-list{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:15px;
+}
+
+.food-card{
+  background:white;
+  padding:20px;
+  text-align:center;
+  border-radius:10px;
+  box-shadow:0 0 10px lightgray;
+}
+
+.emoji{
+  font-size:50px;
+}
+
+.food-card h3{
+  margin-top:10px;
+}
+
+.food-card p{
+  color:#ff6b35;
+  font-weight:bold;
+  margin:10px 0;
+}
+
+button{
+  background:#ff6b35;
+  color:white;
+  border:none;
+  padding:8px 12px;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#e85d2a;
+}
+
+.cart-item{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin:10px 0;
+  padding-bottom:10px;
+  border-bottom:1px solid #ddd;
+}
+
+.qty{
+  margin:0 10px;
+  font-weight:bold;
+}
+
+.order-btn{
+  width:100%;
+  margin-top:15px;
+  padding:10px;
 }
